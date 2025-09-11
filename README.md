@@ -1,5 +1,6 @@
 # BeeHealthy
 
+### Explanation
 BeeHealty is a mobile application concept designed to help busy individuals build and maintain healthy habits. Unlike generic health apps, BeeHealty intelligently integrates personalized wellness recommendations directly into a user's existing daily schedule, making it easier to turn intention into consistent action.
 
 ### The Problem
