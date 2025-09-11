@@ -1,26 +1,7 @@
-<<<<<<< HEAD
 # BeeHealthy
 
-This app is an assignment made to practice Software Engineering. This app will be able to track the user's health, while also giving recommendations and evaluations.
+BeeHealty is a mobile application concept designed to help busy individuals build and maintain healthy habits. Unlike generic health apps, BeeHealty intelligently integrates personalized wellness recommendations directly into a user's existing daily schedule, making it easier to turn intention into consistent action.
 
-Requirements:
-A) login page
-B) user input 
-=======
-# bee_healthy
+Many people struggle to adopt healthier lifestyles, not from a lack of knowledge, but from the difficulty of fitting generic advice into their unique, often hectic, routines. There is a significant gap between knowing what is healthy and being able to implement it practically. BeeHealty was designed to bridge this gap.
 
-An application that measures your health and productivity.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
->>>>>>> FinishedApp
+Instead of providing a static to-do list, BeeHealty analyzes a user's daily routine and calendar. It then suggests small, achievable healthy actions—like taking a short walk, drinking water, or doing stretching exercises—at moments it identifies as opportune. This makes building habits feel seamless rather than like another chore.
